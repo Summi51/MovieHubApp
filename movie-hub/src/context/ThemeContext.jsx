@@ -8,7 +8,6 @@ function ThemeProvider({ children }) {
   const toggleTheme = () => {
     setDarkMode((prev) => !prev);
   };
-
   return (
     <ThemeContext.Provider
       value={{ darkMode, toggleTheme }}
